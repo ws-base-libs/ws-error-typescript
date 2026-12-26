@@ -23,3 +23,7 @@ pnpm run typecheck
 pnpm run build
 pnpm test
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
